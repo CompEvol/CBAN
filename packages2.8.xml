@@ -85,7 +85,7 @@
         <depends on='BEAST.app' atleast='2.8.0'/>
     </package>
     <package name='FoldBeast' version='1.1.0'
-           url="https://github.com/jordandouglas/FoldBeast/releases/download/v1.1.0/FoldBeast.package.v1.1.0.zip"
+           url="https://github.com/jordandouglas/FoldBeast/releases/download/v1.1.0/FoldBeast.v1.1.0.zip"
            description="Substitution models for protein structural phylogenetics"
            projectURL="https://github.com/jordandouglas/FoldBeast/">
         <depends on='BEAST.base' atleast='2.8.0'/>
